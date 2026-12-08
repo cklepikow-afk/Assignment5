@@ -4,10 +4,11 @@
 #include "display.h"
 
 void print_menu() {
-    printf("\n===== Ben's Contact Book =====\n");
-    printf("1. Add a contact\n");
-    printf("2. List all contacts\n");
-    printf("3. Quit\n");
+
+ printf("\n===== Regular Contact Book =====\n");
+ printf("1. Add a contact\n");
+ printf("2. List all contacts\n");
+ printf("3. Quit\n");
 }
 
 int main() {
