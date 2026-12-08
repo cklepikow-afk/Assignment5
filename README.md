@@ -2,6 +2,8 @@
 
 Benjamin Haines and Collin Klepikow
 
+Ben Haines role was Person B
+
 Ben Haines wrote Display files
 
 Collin Klepikow wrote Storage files
